@@ -1,5 +1,6 @@
 @import url(fontawesome-all.min.css);
-@import url("https://fonts.googleapis.com/css?family=Merriweather:300,700,300italic,700italic|Source+Sans+Pro:900");
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap");
+
 
 /*
 	Massively by HTML5 UP
@@ -4687,3 +4688,58 @@ input, select, textarea {
 		}
 
 	}
+
+
+body, input, select, textarea {
+  font-family: "Poppins", "Merriweather", Georgia, serif;
+}
+
+
+body {
+  background-color: #0b1220;
+}
+
+
+a { border-bottom: none; }
+a:hover { color: #7c3aed !important; }
+
+
+#main {
+  border-radius: 18px;
+  overflow: hidden;
+}
+
+
+#intro h1 {
+  text-transform: none;
+  letter-spacing: 0.08em;
+}
+
+
+.button,
+input[type="submit"],
+input[type="reset"],
+input[type="button"],
+button {
+  border-radius: 12px;
+}
+
+.button:hover,
+input[type="submit"]:hover,
+input[type="reset"]:hover,
+input[type="button"]:hover,
+button:hover {
+  box-shadow: inset 0 0 0 2px #7c3aed !important;
+  color: #7c3aed !important;
+}
+
+
+.post.featured header.major p {
+  font-size: 1.05rem;
+  line-height: 1.8;
+}
+
+
+#nav {
+  background: rgba(255, 255, 255, 0.12);
+}
